@@ -1,0 +1,7 @@
+/* Tailwind base import — this pulls in all the utility classes we need */
+@import "tailwindcss";
+
+/* Keep things clean and simple — light mode only for this app */
+body {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
