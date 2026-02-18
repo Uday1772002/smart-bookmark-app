@@ -2,7 +2,7 @@
 
 A simple, real-time bookmark manager built with Next.js (App Router), Supabase, and Tailwind CSS.
 
-**Live URL:** *(add your Vercel URL here after deploying)*
+**Live URL:** [https://smart-bookmark-app-one-theta.vercel.app](https://smart-bookmark-app-one-theta.vercel.app)
 
 ---
 
